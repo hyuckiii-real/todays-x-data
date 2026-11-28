@@ -1,7 +1,42 @@
 {
   "app_type": "english_word",
-  "updated_at": "2026-11-28",
+  "updated_at": "2026-11-29",
   "items": [
+    {
+      "id": 15,
+      "date": "2026-11-29",
+      "category": "Toeic / Business Vocabulary",
+      "title": "Comprehensive",
+      "subtitle": "모든 것을 포함하는, 포괄적인",
+      "summary": "다양한 요소나 정보, 범위를 넓게 포함하여 철저하고 빠짐없이 다루는 상태를 나타내는 비즈니스 및 학술 어휘입니다.",
+      "payload": {
+        "part_of_speech": "형용사",
+        "examples": [
+          {
+            "en": "The committee conducted a comprehensive review of the company's financial policies.",
+            "ko": "위원회는 회사의 재정 정책에 대한 포괄적인 검토를 수행했습니다.",
+            "audio_url": "https://raw.githubusercontent.com/hyuckiii-real/todays-x-data/main/audio/15_ex0.mp3"
+          },
+          {
+            "en": "We need a comprehensive plan to address these safety issues effectively.",
+            "ko": "우리는 이러한 안전 문제를 효과적으로 다루기 위한 종합적인 계획이 필요합니다.",
+            "audio_url": "https://raw.githubusercontent.com/hyuckiii-real/todays-x-data/main/audio/15_ex1.mp3"
+          }
+        ],
+        "synonyms": [
+          "thorough",
+          "extensive",
+          "inclusive",
+          "complete"
+        ],
+        "quiz_distractors": [
+          "이해하기 쉬운",
+          "일시적인",
+          "경쟁력 있는"
+        ],
+        "word_audio_url": "https://raw.githubusercontent.com/hyuckiii-real/todays-x-data/main/audio/15_word.mp3"
+      }
+    },
     {
       "id": 14,
       "date": "2026-11-28",
