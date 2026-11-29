@@ -1,7 +1,41 @@
 {
   "app_type": "english_word",
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-11-30",
   "items": [
+    {
+      "id": 16,
+      "date": "2026-11-30",
+      "category": "비즈니스 영어",
+      "title": "Discrepancy",
+      "subtitle": "비즈니스 문서나 회계에서 자주 쓰이는 '불일치, 차이'라는 뜻의 필수 어휘입니다.",
+      "summary": "불일치, 차이",
+      "payload": {
+        "part_of_speech": "명사",
+        "examples": [
+          {
+            "en": "There is a significant discrepancy between the two reports.",
+            "ko": "두 보고서 사이에 상당한 차이가 있습니다.",
+            "audio_url": "https://raw.githubusercontent.com/hyuckiii-real/todays-x-data/main/audio/16_ex0.mp3"
+          },
+          {
+            "en": "The auditor found a discrepancy in the financial statements.",
+            "ko": "감사인은 재무제표에서 불일치 사항을 발견했습니다.",
+            "audio_url": "https://raw.githubusercontent.com/hyuckiii-real/todays-x-data/main/audio/16_ex1.mp3"
+          }
+        ],
+        "synonyms": [
+          "inconsistency",
+          "variance",
+          "disagreement"
+        ],
+        "quiz_distractors": [
+          "재량권, 자유",
+          "직원, 종업원",
+          "재량의, 임의의"
+        ],
+        "word_audio_url": "https://raw.githubusercontent.com/hyuckiii-real/todays-x-data/main/audio/16_word.mp3"
+      }
+    },
     {
       "id": 15,
       "date": "2026-11-29",
