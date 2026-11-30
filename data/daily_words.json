@@ -1,7 +1,41 @@
 {
   "app_type": "english_word",
-  "updated_at": "2026-11-30",
+  "updated_at": "2026-12-01",
   "items": [
+    {
+      "id": 17,
+      "date": "2026-12-01",
+      "category": "Business Vocabulary",
+      "title": "Delegate",
+      "subtitle": "업무나 권한을 타인에게 위임하다",
+      "summary": "권한이나 업무를 하급자나 다른 사람에게 넘겨주다",
+      "payload": {
+        "part_of_speech": "동사",
+        "examples": [
+          {
+            "en": "A good manager knows how to delegate tasks effectively.",
+            "ko": "유능한 관리자는 업무를 효과적으로 위임하는 방법을 안다.",
+            "audio_url": "https://raw.githubusercontent.com/hyuckiii-real/todays-x-data/main/audio/17_ex0.mp3"
+          },
+          {
+            "en": "She decided to delegate some of her responsibilities to her assistant.",
+            "ko": "그는 자신의 책임 중 일부를 비서에게 위임하기로 결정했다.",
+            "audio_url": "https://raw.githubusercontent.com/hyuckiii-real/todays-x-data/main/audio/17_ex1.mp3"
+          }
+        ],
+        "synonyms": [
+          "Assign",
+          "Authorize",
+          "Entrust"
+        ],
+        "quiz_distractors": [
+          "제거하다",
+          "지연시키다",
+          "축소하다"
+        ],
+        "word_audio_url": "https://raw.githubusercontent.com/hyuckiii-real/todays-x-data/main/audio/17_word.mp3"
+      }
+    },
     {
       "id": 16,
       "date": "2026-11-30",
