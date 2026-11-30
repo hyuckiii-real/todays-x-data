@@ -1,9 +1,9 @@
 {
-  "date": "2026-11-30",
-  "word": "abundant",
-  "phonetic": "/əˈbʌndənt/",
+  "date": "2026-12-01",
+  "word": "pivotal",
+  "phonetic": "/ˈpɪv.ə.təl/",
   "part_of_speech": "adjective",
-  "meaning": "풍부한",
-  "example_en": "The region has abundant natural resources for development.",
-  "example_ko": "그 지역은 개발을 위한 풍부한 천연자원을 가지고 있다."
+  "meaning": "중추적인, 핵심적인",
+  "example_en": "This discovery played a pivotal role in the history of medicine.",
+  "example_ko": "이 발견은 의학 역사에서 중추적인 역할을 했다."
 }
