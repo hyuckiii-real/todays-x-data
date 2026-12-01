@@ -1,7 +1,41 @@
 {
   "app_type": "english_word",
-  "updated_at": "2026-12-01",
+  "updated_at": "2026-12-02",
   "items": [
+    {
+      "id": 18,
+      "date": "2026-12-02",
+      "category": "비즈니스 영어",
+      "title": "Incentivize",
+      "subtitle": "동기 부여를 하다, 장려금을 주어 유도하다",
+      "summary": "어떤 행동이나 성과를 이끌어내기 위해 보상이나 혜택을 제공하여 동기를 부여하는 것을 의미합니다.",
+      "payload": {
+        "part_of_speech": "동사",
+        "examples": [
+          {
+            "en": "The company decided to incentivize its employees by offering performance-based bonuses.",
+            "ko": "그 회사는 성과급을 제공함으로써 직원들에게 동기를 부여하기로 결정했습니다.",
+            "audio_url": "https://raw.githubusercontent.com/hyuckiii-real/todays-x-data/main/audio/18_ex0.mp3"
+          },
+          {
+            "en": "Tax breaks are often used to incentivize investment in renewable energy projects.",
+            "ko": "세금 감면은 종종 재생 에너지 프로젝트에 대한 투자를 장려하기 위해 사용됩니다.",
+            "audio_url": "https://raw.githubusercontent.com/hyuckiii-real/todays-x-data/main/audio/18_ex1.mp3"
+          }
+        ],
+        "synonyms": [
+          "encourage",
+          "motivate",
+          "stimulate"
+        ],
+        "quiz_distractors": [
+          "금지하다",
+          "방해하다",
+          "평가절하하다"
+        ],
+        "word_audio_url": "https://raw.githubusercontent.com/hyuckiii-real/todays-x-data/main/audio/18_word.mp3"
+      }
+    },
     {
       "id": 17,
       "date": "2026-12-01",
