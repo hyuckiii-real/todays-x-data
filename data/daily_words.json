@@ -1,7 +1,42 @@
 {
   "app_type": "english_word",
-  "updated_at": "2026-12-02",
+  "updated_at": "2026-12-03",
   "items": [
+    {
+      "id": 19,
+      "date": "2026-12-03",
+      "category": "비즈니스 영단어",
+      "title": "Leverage",
+      "subtitle": "비즈니스 및 투자에서 자원이나 영향력을 활용하다",
+      "summary": "특정 목적을 달성하기 위해 보유한 자산, 기술, 인맥 등을 최대한 활용하다",
+      "payload": {
+        "part_of_speech": "동사",
+        "examples": [
+          {
+            "en": "We can leverage our strong brand reputation to enter new global markets.",
+            "ko": "우리는 새로운 글로벌 시장에 진입하기 위해 우리의 강력한 브랜드 평판을 활용할 수 있습니다.",
+            "audio_url": "https://raw.githubusercontent.com/hyuckiii-real/todays-x-data/main/audio/19_ex0.mp3"
+          },
+          {
+            "en": "The startup successfully leveraged social media to increase its customer base.",
+            "ko": "그 스타트업은 고객 기반을 늘리기 위해 소셜 미디어를 성공적으로 활용했다.",
+            "audio_url": "https://raw.githubusercontent.com/hyuckiii-real/todays-x-data/main/audio/19_ex1.mp3"
+          }
+        ],
+        "synonyms": [
+          "utilize",
+          "exploite",
+          "employ",
+          "harness"
+        ],
+        "quiz_distractors": [
+          "포기하다",
+          "거절하다",
+          "비난하다"
+        ],
+        "word_audio_url": "https://raw.githubusercontent.com/hyuckiii-real/todays-x-data/main/audio/19_word.mp3"
+      }
+    },
     {
       "id": 18,
       "date": "2026-12-02",
