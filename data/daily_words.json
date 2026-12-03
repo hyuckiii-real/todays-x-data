@@ -1,7 +1,42 @@
 {
   "app_type": "english_word",
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "items": [
+    {
+      "id": 20,
+      "date": "2026-12-04",
+      "category": "비즈니스 어휘",
+      "title": "Yield",
+      "subtitle": "생산하다, 양보하다, 수익",
+      "summary": "어떤 결과나 이익을 산출하거나, 압박에 못 이겨 굴복하거나 양보하는 것을 의미합니다.",
+      "payload": {
+        "part_of_speech": "동사",
+        "examples": [
+          {
+            "en": "The new investment is expected to yield high returns for the company.",
+            "ko": "이번 신규 투자는 회사에 높은 수익을 가져다줄 것으로 기대됩니다.",
+            "audio_url": "https://raw.githubusercontent.com/hyuckiii-real/todays-x-data/main/audio/20_ex0.mp3"
+          },
+          {
+            "en": "We must not yield to the pressure of our competitors.",
+            "ko": "우리는 경쟁사의 압박에 굴복해서는 안 됩니다.",
+            "audio_url": "https://raw.githubusercontent.com/hyuckiii-real/todays-x-data/main/audio/20_ex1.mp3"
+          }
+        ],
+        "synonyms": [
+          "produce",
+          "generate",
+          "submit",
+          "surrender"
+        ],
+        "quiz_distractors": [
+          "방해하다",
+          "비난하다",
+          "거절하다"
+        ],
+        "word_audio_url": "https://raw.githubusercontent.com/hyuckiii-real/todays-x-data/main/audio/20_word.mp3"
+      }
+    },
     {
       "id": 19,
       "date": "2026-12-03",
