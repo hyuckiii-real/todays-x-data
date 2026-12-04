@@ -1,7 +1,42 @@
 {
   "app_type": "english_word",
-  "updated_at": "2026-12-04",
+  "updated_at": "2026-12-05",
   "items": [
+    {
+      "id": 21,
+      "date": "2026-12-05",
+      "category": "비즈니스 어휘",
+      "title": "Curtail",
+      "subtitle": "비즈니스 및 일상에서 사용되는 '줄이다, 삭감하다'의 격식 있는 표현",
+      "summary": "비용, 시간, 권한 등을 의도적으로 줄이거나 제한하는 것을 의미합니다.",
+      "payload": {
+        "part_of_speech": "동사",
+        "examples": [
+          {
+            "en": "The company had to curtail its travel expenses due to budget cuts.",
+            "ko": "회사는 예산 삭감으로 인해 출장비를 줄여야 했다.",
+            "audio_url": "https://raw.githubusercontent.com/hyuckiii-real/todays-x-data/main/audio/21_ex0.mp3"
+          },
+          {
+            "en": "We need to curtail the amount of time spent in meetings.",
+            "ko": "우리는 회의에 소요되는 시간을 단축해야 한다.",
+            "audio_url": "https://raw.githubusercontent.com/hyuckiii-real/todays-x-data/main/audio/21_ex1.mp3"
+          }
+        ],
+        "synonyms": [
+          "Reduce",
+          "Shorten",
+          "Cut back",
+          "Restrict"
+        ],
+        "quiz_distractors": [
+          "지연시키다",
+          "확장하다",
+          "무시하다"
+        ],
+        "word_audio_url": "https://raw.githubusercontent.com/hyuckiii-real/todays-x-data/main/audio/21_word.mp3"
+      }
+    },
     {
       "id": 20,
       "date": "2026-12-04",
