@@ -1,7 +1,41 @@
 {
   "app_type": "english_word",
-  "updated_at": "2026-12-05",
+  "updated_at": "2026-12-06",
   "items": [
+    {
+      "id": 22,
+      "date": "2026-12-06",
+      "category": "토익/비즈니스 어휘",
+      "title": "Superlative",
+      "subtitle": "최고의, 최상의, 최상급의",
+      "summary": "비교할 수 없을 정도로 가장 뛰어난 상태나 최고조에 달한 것을 뜻하며, 비즈니스나 일상에서 극찬을 표현할 때 유용하게 쓰입니다.",
+      "payload": {
+        "part_of_speech": "형용사",
+        "examples": [
+          {
+            "en": "The restaurant is known for its superlative seafood dishes.",
+            "ko": "그 식당은 최고의 해산물 요리로 유명하다.",
+            "audio_url": "https://raw.githubusercontent.com/hyuckiii-real/todays-x-data/main/audio/22_ex0.mp3"
+          },
+          {
+            "en": "She achieved superlative results in her annual performance review.",
+            "ko": "그는 연례 성과 평가에서 최상의 결과를 달성했다.",
+            "audio_url": "https://raw.githubusercontent.com/hyuckiii-real/todays-x-data/main/audio/22_ex1.mp3"
+          }
+        ],
+        "synonyms": [
+          "Outstanding",
+          "Supreme",
+          "Excellent"
+        ],
+        "quiz_distractors": [
+          "표면적인",
+          "부수적인",
+          "상습적인"
+        ],
+        "word_audio_url": "https://raw.githubusercontent.com/hyuckiii-real/todays-x-data/main/audio/22_word.mp3"
+      }
+    },
     {
       "id": 21,
       "date": "2026-12-05",
