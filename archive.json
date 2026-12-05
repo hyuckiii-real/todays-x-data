@@ -223,5 +223,14 @@
     "meaning": "명백한, 명료한, 제정신의",
     "example_en": "She gave a lucid explanation of the complex theory.",
     "example_ko": "그는 그 복잡한 이론에 대해 명료한 설명을 했다."
+  },
+  {
+    "date": "2026-12-06",
+    "word": "ameliorate",
+    "phonetic": "/əˈmiːliəreɪt/",
+    "part_of_speech": "verb",
+    "meaning": "개선하다, 좋아지게 하다",
+    "example_en": "Steps were taken to ameliorate working conditions in the factory.",
+    "example_ko": "공장의근로 여건을 개선하기 위한 조치들이 취해졌다."
   }
 ]
