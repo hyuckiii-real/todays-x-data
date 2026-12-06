@@ -1,7 +1,41 @@
 {
   "app_type": "english_word",
-  "updated_at": "2026-12-06",
+  "updated_at": "2026-12-07",
   "items": [
+    {
+      "id": 23,
+      "date": "2026-12-07",
+      "category": "Business English",
+      "title": "Outsource",
+      "subtitle": "외부에 위탁하다",
+      "summary": "회사가 업무나 서비스의 일부를 내부 직원이 아닌 외부 업체나 전문가에게 맡기는 것을 의미하는 비즈니스 용어입니다.",
+      "payload": {
+        "part_of_speech": "Verb",
+        "examples": [
+          {
+            "en": "The company decided to outsource its customer service operations to a firm in another country.",
+            "ko": "그 회사는 고객 서비스 업무를 다른 나라에 있는 업체에 위탁하기로 결정했습니다.",
+            "audio_url": "https://raw.githubusercontent.com/hyuckiii-real/todays-x-data/main/audio/23_ex0.mp3"
+          },
+          {
+            "en": "We outsource our payroll processing to ensure accuracy and compliance.",
+            "ko": "우리는 정확성과 규정 준수를 위해 급여 처리 업무를 외부에 위탁합니다.",
+            "audio_url": "https://raw.githubusercontent.com/hyuckiii-real/todays-x-data/main/audio/23_ex1.mp3"
+          }
+        ],
+        "synonyms": [
+          "contract out",
+          "subcontract",
+          "farm out"
+        ],
+        "quiz_distractors": [
+          "내부적으로 고용하다",
+          "전적으로 거부하다",
+          "공식적으로 발표하다"
+        ],
+        "word_audio_url": "https://raw.githubusercontent.com/hyuckiii-real/todays-x-data/main/audio/23_word.mp3"
+      }
+    },
     {
       "id": 22,
       "date": "2026-12-06",
