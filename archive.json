@@ -232,5 +232,14 @@
     "meaning": "개선하다, 좋아지게 하다",
     "example_en": "Steps were taken to ameliorate working conditions in the factory.",
     "example_ko": "공장의근로 여건을 개선하기 위한 조치들이 취해졌다."
+  },
+  {
+    "date": "2026-12-07",
+    "word": "conundrum",
+    "phonetic": "/kəˈnʌndrəm/",
+    "part_of_speech": "noun",
+    "meaning": "난제, 수수께끼",
+    "example_en": "Solving this environmental issue is a complex conundrum for scientists.",
+    "example_ko": "이 환경 문제를 해결하는 것은 과학자들에게 복잡한 난제이다."
   }
 ]
