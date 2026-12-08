@@ -1,7 +1,41 @@
 {
   "app_type": "english_word",
-  "updated_at": "2026-12-07",
+  "updated_at": "2026-12-09",
   "items": [
+    {
+      "id": 24,
+      "date": "2026-12-09",
+      "category": "비즈니스 어휘",
+      "title": "Acknowledge",
+      "subtitle": "수령을 확인하거나 사실을 인정하다",
+      "summary": "서류나 이메일 등을 받았음을 알리거나, 어떤 사실을 공식적으로 인정하다",
+      "payload": {
+        "part_of_speech": "동사",
+        "examples": [
+          {
+            "en": "Please acknowledge receipt of this email by the end of the day.",
+            "ko": "오늘 일과 전까지 이 이메일의 수신을 확인해 주시기 바랍니다.",
+            "audio_url": "https://raw.githubusercontent.com/hyuckiii-real/todays-x-data/main/audio/24_ex0.mp3"
+          },
+          {
+            "en": "The management refused to acknowledge the union's demands.",
+            "ko": "경영진은 노조의 요구를 인정하기를 거부했다.",
+            "audio_url": "https://raw.githubusercontent.com/hyuckiii-real/todays-x-data/main/audio/24_ex1.mp3"
+          }
+        ],
+        "synonyms": [
+          "admit",
+          "recognize",
+          "confirm"
+        ],
+        "quiz_distractors": [
+          "비용을 청구하다",
+          "일정을 연기하다",
+          "예산을 삭감하다"
+        ],
+        "word_audio_url": "https://raw.githubusercontent.com/hyuckiii-real/todays-x-data/main/audio/24_word.mp3"
+      }
+    },
     {
       "id": 23,
       "date": "2026-12-07",
