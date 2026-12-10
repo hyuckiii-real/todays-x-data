@@ -1,7 +1,42 @@
 {
   "app_type": "english_word",
-  "updated_at": "2026-12-09",
+  "updated_at": "2026-12-11",
   "items": [
+    {
+      "id": 25,
+      "date": "2026-12-11",
+      "category": "비즈니스 영어",
+      "title": "Expedite",
+      "subtitle": "업무 진행이나 배송 속도를 빠르게 끌어올릴 때 쓰는 비즈니스 필수 동사",
+      "summary": "신속히 처리하다, 촉진하다",
+      "payload": {
+        "part_of_speech": "동사",
+        "examples": [
+          {
+            "en": "We need to expedite the delivery process to meet the client's deadline.",
+            "ko": "고객의 마감 기한을 맞추기 위해 배송 절차를 신속히 처리해야 합니다.",
+            "audio_url": "https://raw.githubusercontent.com/hyuckiii-real/todays-x-data/main/audio/25_ex0.mp3"
+          },
+          {
+            "en": "You can pay an extra fee to expedite your visa application.",
+            "ko": "추가 수수료를 내면 비자 발급 심사를 더 빠르게 진행할 수 있습니다.",
+            "audio_url": "https://raw.githubusercontent.com/hyuckiii-real/todays-x-data/main/audio/25_ex1.mp3"
+          }
+        ],
+        "synonyms": [
+          "accelerate",
+          "speed up",
+          "hasten",
+          "facilitate"
+        ],
+        "quiz_distractors": [
+          "무기한 연기하다",
+          "철저히 검증하다",
+          "잠정 중단하다"
+        ],
+        "word_audio_url": "https://raw.githubusercontent.com/hyuckiii-real/todays-x-data/main/audio/25_word.mp3"
+      }
+    },
     {
       "id": 24,
       "date": "2026-12-09",
