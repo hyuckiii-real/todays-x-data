@@ -268,5 +268,14 @@
     "meaning": "피할 수 없는, 당연한",
     "example_en": "Change is an inevitable part of life.",
     "example_ko": "변화는 삶의 피할 수 없는 부분이다."
+  },
+  {
+    "date": "2026-12-11",
+    "word": "endeavor",
+    "phonetic": "/ɪnˈdɛvər/",
+    "part_of_speech": "noun",
+    "meaning": "노력, 시도",
+    "example_en": "Success requires constant endeavor and dedication.",
+    "example_ko": "성공에는 끊임없는 노력과 헌신이 필요하다."
   }
 ]
