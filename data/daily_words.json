@@ -1,7 +1,42 @@
 {
   "app_type": "english_word",
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-12",
   "items": [
+    {
+      "id": 26,
+      "date": "2026-12-12",
+      "category": "비즈니스 및 일상 어휘",
+      "title": "Procrastinate",
+      "subtitle": "업무나 과제를 자꾸 뒤로 미루는 습관",
+      "summary": "어떤 일을 하기 싫거나 귀찮아서 나중으로 미루다, 지연시키다",
+      "payload": {
+        "part_of_speech": "동사",
+        "examples": [
+          {
+            "en": "If you procrastinate on this project, we will miss the deadline.",
+            "ko": "이 프로젝트를 계속 미루면 마감 기한을 넘기게 될 것입니다.",
+            "audio_url": "https://raw.githubusercontent.com/hyuckiii-real/todays-x-data/main/audio/26_ex0.mp3"
+          },
+          {
+            "en": "Stop procrastinating and finish your report today.",
+            "ko": "미루는 것을 멈추고 오늘 보고서를 끝내세요.",
+            "audio_url": "https://raw.githubusercontent.com/hyuckiii-real/todays-x-data/main/audio/26_ex1.mp3"
+          }
+        ],
+        "synonyms": [
+          "delay",
+          "postpone",
+          "dally",
+          "stall"
+        ],
+        "quiz_distractors": [
+          "성급하게 결정하다",
+          "철저히 조사하다",
+          "효율적으로 배분하다"
+        ],
+        "word_audio_url": "https://raw.githubusercontent.com/hyuckiii-real/todays-x-data/main/audio/26_word.mp3"
+      }
+    },
     {
       "id": 25,
       "date": "2026-12-11",
