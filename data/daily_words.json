@@ -1,7 +1,42 @@
 {
   "app_type": "english_word",
-  "updated_at": "2026-12-12",
+  "updated_at": "2026-12-13",
   "items": [
+    {
+      "id": 27,
+      "date": "2026-12-13",
+      "category": "비즈니스 실무",
+      "title": "Streamline",
+      "subtitle": "공정이나 절차를 간소화하고 능률화하다",
+      "summary": "(공정·조직 등을) 간소화하다, 능률화하다",
+      "payload": {
+        "part_of_speech": "동사 (Verb)",
+        "examples": [
+          {
+            "en": "The company plans to streamline its operations to reduce overhead costs.",
+            "ko": "회사는 운영비를 절감하기 위해 운영 방식을 간소화할 계획이다.",
+            "audio_url": "https://raw.githubusercontent.com/hyuckiii-real/todays-x-data/main/audio/27_ex0.mp3"
+          },
+          {
+            "en": "We implemented a new software system to streamline the approval process.",
+            "ko": "우리는 결재 절차를 간소화하기 위해 새로운 소프트웨어 시스템을 도입했다.",
+            "audio_url": "https://raw.githubusercontent.com/hyuckiii-real/todays-x-data/main/audio/27_ex1.mp3"
+          }
+        ],
+        "synonyms": [
+          "simplify",
+          "optimize",
+          "rationalize",
+          "expedite"
+        ],
+        "quiz_distractors": [
+          "(자금을) 횡령하다",
+          "(분쟁을) 중재하다",
+          "(자격을) 박탈하다"
+        ],
+        "word_audio_url": "https://raw.githubusercontent.com/hyuckiii-real/todays-x-data/main/audio/27_word.mp3"
+      }
+    },
     {
       "id": 26,
       "date": "2026-12-12",
