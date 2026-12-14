@@ -1,7 +1,42 @@
 {
   "app_type": "english_word",
-  "updated_at": "2026-12-13",
+  "updated_at": "2026-12-14",
   "items": [
+    {
+      "id": 28,
+      "date": "2026-12-14",
+      "category": "비즈니스 영어",
+      "title": "Disseminate",
+      "subtitle": "정보나 지식을 널리 공유할 때 자주 쓰이는 비즈니스 어휘",
+      "summary": "(정보·지식 등을) 널리 퍼뜨리다, 전파하다",
+      "payload": {
+        "part_of_speech": "동사",
+        "examples": [
+          {
+            "en": "The organization aims to disseminate critical health information to rural communities.",
+            "ko": "그 기관은 농촌 지역 사회에 중요한 건강 정보를 널리 보급하는 것을 목표로 합니다.",
+            "audio_url": "https://raw.githubusercontent.com/hyuckiii-real/todays-x-data/main/audio/28_ex0.mp3"
+          },
+          {
+            "en": "We need an efficient platform to disseminate project updates to all stakeholders.",
+            "ko": "모든 이해관계자에게 프로젝트 업데이트 사항을 공유하고 전파할 효율적인 플랫폼이 필요합니다.",
+            "audio_url": "https://raw.githubusercontent.com/hyuckiii-real/todays-x-data/main/audio/28_ex1.mp3"
+          }
+        ],
+        "synonyms": [
+          "circulate",
+          "distribute",
+          "disperse",
+          "propagate"
+        ],
+        "quiz_distractors": [
+          "폐기 처분하다",
+          "독점적으로 소유하다",
+          "의도적으로 은폐하다"
+        ],
+        "word_audio_url": "https://raw.githubusercontent.com/hyuckiii-real/todays-x-data/main/audio/28_word.mp3"
+      }
+    },
     {
       "id": 27,
       "date": "2026-12-13",
