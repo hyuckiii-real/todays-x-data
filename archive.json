@@ -322,5 +322,14 @@
     "meaning": "부지런한, 근면한",
     "example_en": "She is a diligent student who always finishes her homework on time.",
     "example_ko": "그녀는 항상 숙제를 제때 끝내는 부지런한 학생이다."
+  },
+  {
+    "date": "2026-12-17",
+    "word": "candid",
+    "phonetic": "/'kændɪd/",
+    "part_of_speech": "adjective",
+    "meaning": "솔직한, 숨김없는",
+    "example_en": "She gave a candid interview about her past mistakes.",
+    "example_ko": "그는 자신의 과거 실수에 대해 솔직한 인터뷰를 했다."
   }
 ]
