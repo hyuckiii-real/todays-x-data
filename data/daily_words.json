@@ -1,7 +1,41 @@
 {
   "app_type": "english_word",
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-16",
   "items": [
+    {
+      "id": 29,
+      "date": "2026-12-16",
+      "category": "비즈니스 및 학술 어휘",
+      "title": "Inherent",
+      "subtitle": "타고난, 본질적인",
+      "summary": "어떤 것의 일부분으로서 내재되어 있거나, 태어날 때부터 가지고 있는 본질적인 성질을 뜻합니다.",
+      "payload": {
+        "part_of_speech": "형용사",
+        "examples": [
+          {
+            "en": "There are inherent risks in any new business venture.",
+            "ko": "모든 새로운 사업 투자에는 본질적인 위험이 내재되어 있습니다.",
+            "audio_url": "https://raw.githubusercontent.com/hyuckiii-real/todays-x-data/main/audio/29_ex0.mp3"
+          },
+          {
+            "en": "Creativity is an inherent part of his personality.",
+            "ko": "창의성은 그의 성격의 타고난 일부분입니다.",
+            "audio_url": "https://raw.githubusercontent.com/hyuckiii-real/todays-x-data/main/audio/29_ex1.mp3"
+          }
+        ],
+        "synonyms": [
+          "intrinsic",
+          "innate",
+          "ingrained"
+        ],
+        "quiz_distractors": [
+          "일시적인",
+          "외부의",
+          "모호한"
+        ],
+        "word_audio_url": "https://raw.githubusercontent.com/hyuckiii-real/todays-x-data/main/audio/29_word.mp3"
+      }
+    },
     {
       "id": 28,
       "date": "2026-12-14",
