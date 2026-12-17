@@ -1,7 +1,42 @@
 {
   "app_type": "english_word",
-  "updated_at": "2026-12-16",
+  "updated_at": "2026-12-17",
   "items": [
+    {
+      "id": 30,
+      "date": "2026-12-17",
+      "category": "비즈니스 / 채용",
+      "title": "Commensurate",
+      "subtitle": "상응하는, 비례하는",
+      "summary": "(액수나 정도 등이) 상응하는, 비례하는",
+      "payload": {
+        "part_of_speech": "형용사",
+        "examples": [
+          {
+            "en": "Salary will be commensurate with experience and qualifications.",
+            "ko": "급여는 경력과 자격 요건에 상응하여 결정됩니다.",
+            "audio_url": "https://raw.githubusercontent.com/hyuckiii-real/todays-x-data/main/audio/30_ex0.mp3"
+          },
+          {
+            "en": "The level of compensation should be commensurate with the amount of work required.",
+            "ko": "보상 수준은 요구되는 업무량에 비례해야 합니다.",
+            "audio_url": "https://raw.githubusercontent.com/hyuckiii-real/todays-x-data/main/audio/30_ex1.mp3"
+          }
+        ],
+        "synonyms": [
+          "proportionate",
+          "corresponding",
+          "equivalent",
+          "consistent"
+        ],
+        "quiz_distractors": [
+          "일시적인",
+          "독립적인",
+          "의무적인"
+        ],
+        "word_audio_url": "https://raw.githubusercontent.com/hyuckiii-real/todays-x-data/main/audio/30_word.mp3"
+      }
+    },
     {
       "id": 29,
       "date": "2026-12-16",
