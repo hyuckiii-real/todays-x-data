@@ -1,7 +1,42 @@
 {
   "app_type": "english_word",
-  "updated_at": "2026-12-17",
+  "updated_at": "2026-12-18",
   "items": [
+    {
+      "id": 31,
+      "date": "2026-12-18",
+      "category": "비즈니스 형용사",
+      "title": "Feasible",
+      "subtitle": "실행 가능한, 실현 가능한",
+      "summary": "실행 가능한",
+      "payload": {
+        "part_of_speech": "형용사",
+        "examples": [
+          {
+            "en": "It is simply not feasible to complete the project within this budget.",
+            "ko": "이 예산 내에서 프로젝트를 완료하는 것은 현실적으로 실행 가능하지 않습니다.",
+            "audio_url": "https://raw.githubusercontent.com/hyuckiii-real/todays-x-data/main/audio/31_ex0.mp3"
+          },
+          {
+            "en": "Management asked for a more feasible alternative to reduce operating costs.",
+            "ko": "경영진은 운영비를 절감할 수 있는 보다 실현 가능한 대안을 요구했습니다.",
+            "audio_url": "https://raw.githubusercontent.com/hyuckiii-real/todays-x-data/main/audio/31_ex1.mp3"
+          }
+        ],
+        "synonyms": [
+          "viable",
+          "practicable",
+          "achievable",
+          "workable"
+        ],
+        "quiz_distractors": [
+          "수익성이 높은",
+          "임시변통의",
+          "위태로운"
+        ],
+        "word_audio_url": "https://raw.githubusercontent.com/hyuckiii-real/todays-x-data/main/audio/31_word.mp3"
+      }
+    },
     {
       "id": 30,
       "date": "2026-12-17",
