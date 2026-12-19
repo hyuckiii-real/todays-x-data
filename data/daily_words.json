@@ -1,7 +1,41 @@
 {
   "app_type": "english_word",
-  "updated_at": "2026-12-18",
+  "updated_at": "2026-12-20",
   "items": [
+    {
+      "id": 32,
+      "date": "2026-12-20",
+      "category": "비즈니스 어휘",
+      "title": "Ameliorate",
+      "subtitle": "상황을 개선하다",
+      "summary": "더 나은 상태로 만들거나 상황을 개선하다는 뜻으로, 특히 부정적인 상황이나 고통 등을 완화할 때 사용하는 격식 있는 표현입니다.",
+      "payload": {
+        "part_of_speech": "동사",
+        "examples": [
+          {
+            "en": "The government is taking steps to ameliorate the living conditions of the refugees.",
+            "ko": "정부는 난민들의 생활 여건을 개선하기 위한 조치를 취하고 있습니다.",
+            "audio_url": "https://raw.githubusercontent.com/hyuckiii-real/todays-x-data/main/audio/32_ex0.mp3"
+          },
+          {
+            "en": "New technology can help ameliorate the efficiency of our production line.",
+            "ko": "새로운 기술은 우리 생산 라인의 효율성을 개선하는 데 도움이 될 수 있습니다.",
+            "audio_url": "https://raw.githubusercontent.com/hyuckiii-real/todays-x-data/main/audio/32_ex1.mp3"
+          }
+        ],
+        "synonyms": [
+          "Improve",
+          "Enhance",
+          "Better"
+        ],
+        "quiz_distractors": [
+          "악화시키다",
+          "무시하다",
+          "모방하다"
+        ],
+        "word_audio_url": "https://raw.githubusercontent.com/hyuckiii-real/todays-x-data/main/audio/32_word.mp3"
+      }
+    },
     {
       "id": 31,
       "date": "2026-12-18",
