@@ -1,7 +1,41 @@
 {
   "app_type": "english_word",
-  "updated_at": "2026-12-20",
+  "updated_at": "2026-12-21",
   "items": [
+    {
+      "id": 33,
+      "date": "2026-12-21",
+      "category": "비즈니스 어휘",
+      "title": "Stringent",
+      "subtitle": "[ˈstrɪndʒənt] 규제나 기준이 빈틈없이 엄격한",
+      "summary": "(법규·조건 등이) 엄격한, 엄중한",
+      "payload": {
+        "part_of_speech": "형용사",
+        "examples": [
+          {
+            "en": "All employees must comply with stringent safety regulations in the laboratory.",
+            "ko": "모든 직원은 연구실 내의 엄격한 안전 규정을 준수해야 합니다.",
+            "audio_url": "https://raw.githubusercontent.com/hyuckiii-real/todays-x-data/main/audio/33_ex0.mp3"
+          },
+          {
+            "en": "The bank introduced more stringent criteria for approving commercial loans.",
+            "ko": "그 은행은 상업 대출 승인을 위해 더욱 엄격한 기준을 도입했습니다.",
+            "audio_url": "https://raw.githubusercontent.com/hyuckiii-real/todays-x-data/main/audio/33_ex1.mp3"
+          }
+        ],
+        "synonyms": [
+          "Strict",
+          "Rigorous",
+          "Demanding"
+        ],
+        "quiz_distractors": [
+          "독창적인",
+          "임시적인",
+          "지속 가능한"
+        ],
+        "word_audio_url": "https://raw.githubusercontent.com/hyuckiii-real/todays-x-data/main/audio/33_word.mp3"
+      }
+    },
     {
       "id": 32,
       "date": "2026-12-20",
