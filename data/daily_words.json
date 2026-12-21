@@ -1,7 +1,42 @@
 {
   "app_type": "english_word",
-  "updated_at": "2026-12-21",
+  "updated_at": "2026-12-22",
   "items": [
+    {
+      "id": 34,
+      "date": "2026-12-22",
+      "category": "비즈니스 어휘",
+      "title": "Vindicate",
+      "subtitle": "정당함을 입증하다, 무죄를 입증하다",
+      "summary": "어떤 비난이나 의심을 받는 상황에서 증거를 제시하여 결백이나 타당성을 증명해 내는 것을 의미합니다.",
+      "payload": {
+        "part_of_speech": "동사",
+        "examples": [
+          {
+            "en": "The new evidence helped to vindicate the CEO from the charges of embezzlement.",
+            "ko": "새로운 증거는 CEO가 횡령 혐의를 벗는 데 도움을 주었다.",
+            "audio_url": "https://raw.githubusercontent.com/hyuckiii-real/todays-x-data/main/audio/34_ex0.mp3"
+          },
+          {
+            "en": "Her decision was vindicated when the market trends shifted in our favor.",
+            "ko": "시장의 흐름이 우리에게 유리하게 바뀌면서 그녀의 결정이 옳았음이 증명되었다.",
+            "audio_url": "https://raw.githubusercontent.com/hyuckiii-real/todays-x-data/main/audio/34_ex1.mp3"
+          }
+        ],
+        "synonyms": [
+          "justify",
+          "exonerate",
+          "clear",
+          "uphold"
+        ],
+        "quiz_distractors": [
+          "위반하다",
+          "복수하다",
+          "지연시키다"
+        ],
+        "word_audio_url": "https://raw.githubusercontent.com/hyuckiii-real/todays-x-data/main/audio/34_word.mp3"
+      }
+    },
     {
       "id": 33,
       "date": "2026-12-21",
