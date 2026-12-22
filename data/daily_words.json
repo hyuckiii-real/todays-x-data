@@ -1,7 +1,41 @@
 {
   "app_type": "english_word",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "items": [
+    {
+      "id": 35,
+      "date": "2026-12-23",
+      "category": "비즈니스 어휘",
+      "title": "Pertinent",
+      "subtitle": "비즈니스 문서와 회의에서 '관련 있는, 적절한'을 격식 있게 나타내는 어휘",
+      "summary": "(특정 상황·문제에) 관련된, 적절한",
+      "payload": {
+        "part_of_speech": "형용사",
+        "examples": [
+          {
+            "en": "Please submit all pertinent documents before the contract review meeting.",
+            "ko": "계약 검토 회의 전에 관련된 모든 서류를 제출해 주시기 바랍니다.",
+            "audio_url": "https://raw.githubusercontent.com/hyuckiii-real/todays-x-data/main/audio/35_ex0.mp3"
+          },
+          {
+            "en": "Her background in data analysis is highly pertinent to this new project.",
+            "ko": "데이터 분석에 대한 그녀의 배경지식은 이번 신규 프로젝트와 매우 밀접하게 관련되어 있다.",
+            "audio_url": "https://raw.githubusercontent.com/hyuckiii-real/todays-x-data/main/audio/35_ex1.mp3"
+          }
+        ],
+        "synonyms": [
+          "relevant",
+          "applicable",
+          "apposite"
+        ],
+        "quiz_distractors": [
+          "임박한",
+          "모호한",
+          "일시적인"
+        ],
+        "word_audio_url": "https://raw.githubusercontent.com/hyuckiii-real/todays-x-data/main/audio/35_word.mp3"
+      }
+    },
     {
       "id": 34,
       "date": "2026-12-22",
