@@ -1,7 +1,41 @@
 {
   "app_type": "english_word",
-  "updated_at": "2026-12-23",
+  "updated_at": "2026-12-24",
   "items": [
+    {
+      "id": 36,
+      "date": "2026-12-24",
+      "category": "비즈니스 영어",
+      "title": "Exemplify",
+      "subtitle": "전형적인 예가 되다, 예증하다",
+      "summary": "어떤 것의 전형적인 본보기나 사례가 되어 그것을 명확히 보여줄 때 사용하는 단어입니다.",
+      "payload": {
+        "part_of_speech": "verb",
+        "examples": [
+          {
+            "en": "His hard work and dedication exemplify the values of our company.",
+            "ko": "그의 근면함과 헌신은 우리 회사의 가치를 전형적으로 보여줍니다.",
+            "audio_url": "https://raw.githubusercontent.com/hyuckiii-real/todays-x-data/main/audio/36_ex0.mp3"
+          },
+          {
+            "en": "This project exemplifies the kind of innovation we are aiming for.",
+            "ko": "이 프로젝트는 우리가 지향하는 혁신의 유형을 잘 보여주는 사례입니다.",
+            "audio_url": "https://raw.githubusercontent.com/hyuckiii-real/todays-x-data/main/audio/36_ex1.mp3"
+          }
+        ],
+        "synonyms": [
+          "represent",
+          "epitomize",
+          "demonstrate"
+        ],
+        "quiz_distractors": [
+          "단순화하다",
+          "변형시키다",
+          "과장하다"
+        ],
+        "word_audio_url": "https://raw.githubusercontent.com/hyuckiii-real/todays-x-data/main/audio/36_word.mp3"
+      }
+    },
     {
       "id": 35,
       "date": "2026-12-23",
