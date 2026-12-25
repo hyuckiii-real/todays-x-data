@@ -1,7 +1,41 @@
 {
   "app_type": "english_word",
-  "updated_at": "2026-12-25",
+  "updated_at": "2026-12-26",
   "items": [
+    {
+      "id": 38,
+      "date": "2026-12-26",
+      "category": "비즈니스·계약",
+      "title": "Stipulate",
+      "subtitle": "계약서나 공식 합의에서 조건을 명확히 밝힐 때 쓰는 비즈니스 필수 동사",
+      "summary": "(계약·조건 등을) 명시하다, 규정하다",
+      "payload": {
+        "part_of_speech": "동사",
+        "examples": [
+          {
+            "en": "The contract stipulates that payment must be made within thirty days of delivery.",
+            "ko": "계약서에는 납품 후 30일 이내에 대금이 지급되어야 한다고 규정되어 있습니다.",
+            "audio_url": "https://raw.githubusercontent.com/hyuckiii-real/todays-x-data/main/audio/38_ex0.mp3"
+          },
+          {
+            "en": "Unless otherwise stipulated, all team members are expected to attend the weekly briefing.",
+            "ko": "별도로 명시되지 않는 한, 모든 팀원은 주간 브리핑에 참석해야 합니다.",
+            "audio_url": "https://raw.githubusercontent.com/hyuckiii-real/todays-x-data/main/audio/38_ex1.mp3"
+          }
+        ],
+        "synonyms": [
+          "specify",
+          "prescribe",
+          "state"
+        ],
+        "quiz_distractors": [
+          "파기하다",
+          "위임하다",
+          "유보하다"
+        ],
+        "word_audio_url": "https://raw.githubusercontent.com/hyuckiii-real/todays-x-data/main/audio/38_word.mp3"
+      }
+    },
     {
       "id": 37,
       "date": "2026-12-25",
