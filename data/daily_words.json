@@ -1,7 +1,42 @@
 {
   "app_type": "english_word",
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-28",
   "items": [
+    {
+      "id": 40,
+      "date": "2026-12-28",
+      "category": "비즈니스 어휘",
+      "title": "Abrogate",
+      "subtitle": "공식적으로 폐지하다, 철폐하다",
+      "summary": "법률, 합의, 조약 등을 공식적으로 폐지하거나 무효화할 때 사용하는 격식 있는 표현입니다.",
+      "payload": {
+        "part_of_speech": "동사",
+        "examples": [
+          {
+            "en": "The new government decided to abrogate the controversial trade agreement.",
+            "ko": "새 정부는 논란이 많은 무역 협정을 폐지하기로 결정했다.",
+            "audio_url": "https://raw.githubusercontent.com/hyuckiii-real/todays-x-data/main/audio/40_ex0.mp3"
+          },
+          {
+            "en": "They have no right to abrogate the contract without notice.",
+            "ko": "그들은 통보 없이 계약을 파기할 권리가 없다.",
+            "audio_url": "https://raw.githubusercontent.com/hyuckiii-real/todays-x-data/main/audio/40_ex1.mp3"
+          }
+        ],
+        "synonyms": [
+          "repeal",
+          "revoke",
+          "rescind",
+          "annul"
+        ],
+        "quiz_distractors": [
+          "옹호하다",
+          "통합하다",
+          "장려하다"
+        ],
+        "word_audio_url": "https://raw.githubusercontent.com/hyuckiii-real/todays-x-data/main/audio/40_word.mp3"
+      }
+    },
     {
       "id": 39,
       "date": "2026-12-27",
