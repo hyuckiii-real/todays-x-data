@@ -1,7 +1,42 @@
 {
   "app_type": "english_word",
-  "updated_at": "2026-12-26",
+  "updated_at": "2026-12-27",
   "items": [
+    {
+      "id": 39,
+      "date": "2026-12-27",
+      "category": "비즈니스 어휘",
+      "title": "Concur",
+      "subtitle": "의견이 일치하다, 동의하다",
+      "summary": "어떤 사안에 대해 다른 사람과 같은 의견을 가지거나 생각이 일치할 때 사용하는 격식 있는 표현입니다.",
+      "payload": {
+        "part_of_speech": "동사",
+        "examples": [
+          {
+            "en": "The board of directors concurred with the CEO's proposal to expand into new markets.",
+            "ko": "이사회는 새로운 시장으로 확장하자는 최고경영자의 제안에 동의했다.",
+            "audio_url": "https://raw.githubusercontent.com/hyuckiii-real/todays-x-data/main/audio/39_ex0.mp3"
+          },
+          {
+            "en": "Historians often concur that the event served as a major turning point in the war.",
+            "ko": "역사가들은 그 사건이 전쟁의 주요 전환점이 되었다는 점에 대체로 의견을 같이한다.",
+            "audio_url": "https://raw.githubusercontent.com/hyuckiii-real/todays-x-data/main/audio/39_ex1.mp3"
+          }
+        ],
+        "synonyms": [
+          "Agree",
+          "Assent",
+          "Accord",
+          "Consent"
+        ],
+        "quiz_distractors": [
+          "경쟁하다",
+          "방해하다",
+          "획득하다"
+        ],
+        "word_audio_url": "https://raw.githubusercontent.com/hyuckiii-real/todays-x-data/main/audio/39_word.mp3"
+      }
+    },
     {
       "id": 38,
       "date": "2026-12-26",
