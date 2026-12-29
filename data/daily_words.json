@@ -1,7 +1,42 @@
 {
   "app_type": "english_word",
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "items": [
+    {
+      "id": 41,
+      "date": "2026-12-29",
+      "category": "비즈니스 어휘",
+      "title": "Scrutinize",
+      "subtitle": "빈틈없이 꼼꼼하게 살피고 검토할 때",
+      "summary": "면밀히 조사하다, 철저히 검토하다",
+      "payload": {
+        "part_of_speech": "동사",
+        "examples": [
+          {
+            "en": "The auditor will scrutinize all financial records before approving the budget.",
+            "ko": "감사관은 예산을 승인하기 전에 모든 재무 기록을 철저히 검토할 것이다.",
+            "audio_url": "https://raw.githubusercontent.com/hyuckiii-real/todays-x-data/main/audio/41_ex0.mp3"
+          },
+          {
+            "en": "Investors scrutinized the terms of the merger proposal carefully.",
+            "ko": "투자자들은 합병 제안서의 조항들을 면밀히 조사했다.",
+            "audio_url": "https://raw.githubusercontent.com/hyuckiii-real/todays-x-data/main/audio/41_ex1.mp3"
+          }
+        ],
+        "synonyms": [
+          "examine",
+          "inspect",
+          "audit",
+          "analyze"
+        ],
+        "quiz_distractors": [
+          "즉각 보류하다",
+          "임의로 위조하다",
+          "흔쾌히 승인하다"
+        ],
+        "word_audio_url": "https://raw.githubusercontent.com/hyuckiii-real/todays-x-data/main/audio/41_word.mp3"
+      }
+    },
     {
       "id": 40,
       "date": "2026-12-28",
