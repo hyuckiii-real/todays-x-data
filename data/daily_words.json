@@ -1,7 +1,42 @@
 {
   "app_type": "english_word",
-  "updated_at": "2026-12-29",
+  "updated_at": "2026-12-30",
   "items": [
+    {
+      "id": 42,
+      "date": "2026-12-30",
+      "category": "비즈니스 어휘",
+      "title": "Facilitate",
+      "subtitle": "과정이나 절차를 더 수월하고 원활하게 돕다",
+      "summary": "용이하게 하다, 촉진하다",
+      "payload": {
+        "part_of_speech": "동사",
+        "examples": [
+          {
+            "en": "The new software is designed to facilitate communication between remote teams.",
+            "ko": "새로운 소프트웨어는 원격 팀 간의 소통을 원활하게 돕도록 설계되었습니다.",
+            "audio_url": "https://raw.githubusercontent.com/hyuckiii-real/todays-x-data/main/audio/42_ex0.mp3"
+          },
+          {
+            "en": "An experienced moderator was invited to facilitate the panel discussion.",
+            "ko": "패널 토론을 매끄럽게 진행하기 위해 경험 많은 사회자가 초청되었습니다.",
+            "audio_url": "https://raw.githubusercontent.com/hyuckiii-real/todays-x-data/main/audio/42_ex1.mp3"
+          }
+        ],
+        "synonyms": [
+          "ease",
+          "expedite",
+          "assist",
+          "promote"
+        ],
+        "quiz_distractors": [
+          "보상하다",
+          "비판하다",
+          "포기하다"
+        ],
+        "word_audio_url": "https://raw.githubusercontent.com/hyuckiii-real/todays-x-data/main/audio/42_word.mp3"
+      }
+    },
     {
       "id": 41,
       "date": "2026-12-29",
