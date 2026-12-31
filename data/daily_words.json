@@ -1,7 +1,42 @@
 {
   "app_type": "english_word",
-  "updated_at": "2026-12-30",
+  "updated_at": "2027-01-01",
   "items": [
+    {
+      "id": 43,
+      "date": "2027-01-01",
+      "category": "비즈니스 어휘",
+      "title": "Relinquish",
+      "subtitle": "권리나 지위 등을 공식적으로 포기하거나 넘겨줄 때 쓰는 고급 비즈니스 어휘",
+      "summary": "(권리·소유권·직책 등을) 포기하다, 양도하다",
+      "payload": {
+        "part_of_speech": "동사",
+        "examples": [
+          {
+            "en": "He was forced to relinquish control of the company after the financial audit.",
+            "ko": "그는 재무 감사 이후 회사 경영권을 양도할 수밖에 없었습니다.",
+            "audio_url": "https://raw.githubusercontent.com/hyuckiii-real/todays-x-data/main/audio/43_ex0.mp3"
+          },
+          {
+            "en": "The manager refused to relinquish her responsibilities despite the tight schedule.",
+            "ko": "그 관리자는 빠듯한 일정에도 불구하고 자신의 직무를 포기하기를 거부했습니다.",
+            "audio_url": "https://raw.githubusercontent.com/hyuckiii-real/todays-x-data/main/audio/43_ex1.mp3"
+          }
+        ],
+        "synonyms": [
+          "renounce",
+          "surrender",
+          "cede",
+          "abandon"
+        ],
+        "quiz_distractors": [
+          "협상하다",
+          "보류하다",
+          "확립하다"
+        ],
+        "word_audio_url": "https://raw.githubusercontent.com/hyuckiii-real/todays-x-data/main/audio/43_word.mp3"
+      }
+    },
     {
       "id": 42,
       "date": "2026-12-30",
