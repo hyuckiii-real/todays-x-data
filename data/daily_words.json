@@ -1,7 +1,43 @@
 {
   "app_type": "english_word",
-  "updated_at": "2027-01-01",
+  "updated_at": "2027-01-02",
   "items": [
+    {
+      "id": 44,
+      "date": "2027-01-02",
+      "category": "비즈니스 및 시사 필수 어휘",
+      "title": "Pivotal",
+      "subtitle": "극히 중요한, 중추적인 역할을 하는",
+      "summary": "중추적인, 극히 중요한",
+      "payload": {
+        "part_of_speech": "형용사",
+        "examples": [
+          {
+            "en": "Customer feedback played a pivotal role in redesigning the application.",
+            "ko": "고객 피드백은 애플리케이션을 재설계하는 데 중추적인 역할을 했습니다.",
+            "audio_url": "https://raw.githubusercontent.com/hyuckiii-real/todays-x-data/main/audio/44_ex0.mp3"
+          },
+          {
+            "en": "The upcoming board meeting will be a pivotal moment for the company's expansion plans.",
+            "ko": "다가오는 이사회는 회사의 확장 계획에 있어 극히 중요한 순간이 될 것입니다.",
+            "audio_url": "https://raw.githubusercontent.com/hyuckiii-real/todays-x-data/main/audio/44_ex1.mp3"
+          }
+        ],
+        "synonyms": [
+          "crucial",
+          "vital",
+          "central",
+          "decisive",
+          "momentous"
+        ],
+        "quiz_distractors": [
+          "부수적인",
+          "변덕스러운",
+          "진부한"
+        ],
+        "word_audio_url": "https://raw.githubusercontent.com/hyuckiii-real/todays-x-data/main/audio/44_word.mp3"
+      }
+    },
     {
       "id": 43,
       "date": "2027-01-01",
